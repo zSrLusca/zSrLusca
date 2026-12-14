@@ -2,7 +2,7 @@
 
 **Desenvolvedor Front-End & Mobile**
 
-Me chamo Lucas Raniery, tenho 25 anos e sou natural de São Paulo. Atualmente, faço parte da equipe de desenvolvimento mobile na empresa TheMembers.
+Me chamo Lucas Raniery, tenho 25 anos e sou natural de São Paulo. Atualmente, faço parte da equipe de desenvolvimento mobile nas empresas TheMembers | PetRespondi | AgendaTudo.ai
 
 <p align="left">
     <a href="https://github.com/zSrLusca?tab=repositories&sort=stargazers">
